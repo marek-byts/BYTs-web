@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BYT(s) – správa nájomných bytov</title>
+<title>BYT(s) – tmavý návrh</title>
 <meta name="claude:search" content="Webstránka firmy na aktívnu správu nájomných bytov pre prenajímateľov. Tmavozelená titulka s veľkou fotkou zariadeného bytu, čísla portfólia, ukážky pred a po, zoznam služieb, cena a kontakt. Ide o firemný web alebo landing page realitnej správcovskej firmy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Playfair+Display:wght@600;700&family=Figtree:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500;1,6..96,600&family=Playfair+Display:wght@600;700&family=Figtree:wght@300;400;600;700&display=swap">
 <style>
-:root{color-scheme:light;--bg:#ffffff;--bg2:#f6f1ee;--card:#ffffff;--ink:#2b1a14;--soft:#6e5a51;--deep:#800020;--gold:#bcd8ec;--gold-ink:#a3223c;--line:#eadfd8;--choc:#5a3a2c}
+:root{color-scheme:light;--bg:#faf6f0;--bg2:#f3ece2;--card:#ffffff;--ink:#2a1d18;--soft:#6f5f56;--deep:#1c1311;--gold:#8c1430;--gold-ink:#8c1430;--on-acc:#ffffff;--glow:rgba(140,20,48,.42);--line:#e8ddd0;--choc:#5a3a2c;--bur:#8c1430}
+:root[data-acc=b]{--gold:#8c1430;--gold-ink:#8c1430;--on-acc:#ffffff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.num{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1,h2,h3,.num{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
 h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:14px}
 h3{font-size:22px;line-height:1.2}
 p{margin:0}
@@ -26,14 +27,17 @@ a{color:inherit}
 .btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+.pp .solo img{aspect-ratio:4/5;max-height:640px}
 </style>
+<style>.acc-sw{display:none!important}</style>
 </head>
 <body>
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#ffffff;padding:12px max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.14)}
 nav .wrap{display:flex;align-items:center;gap:20px}
-.logo{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;letter-spacing:.04em;font-size:28px;text-decoration:none}.logo span{color:var(--gold)}
+.logo{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:700;letter-spacing:.04em;font-size:28px;text-decoration:none}.logo span{color:var(--gold)}
 nav .links{display:flex;gap:22px;margin-left:auto}
 nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{opacity:1}
 nav .btn{min-height:42px;padding:0 18px}
@@ -41,8 +45,8 @@ nav .btn{min-height:42px;padding:0 18px}
 </style>
 <nav>
 <div class="wrap">
-<a class="logo" href="#top">BYT<span>(s)</span></a>
-<div class="links"><a href="#cesta">Ako pracujeme</a><a href="#vysledky">Výsledky</a><a href="#sluzby">Služby</a><a href="#cena">Cena</a><a href="#riesenia">Riešenia</a></div>
+<a class="logo" href="#top">BYT<span style="font-style:italic">(s)</span></a>
+<div class="links"><a href="#sluzby">Správa</a><a href="#vysledky">Výsledky</a><a href="#cena">Cena</a><a href="#riesenia">Ďalšie služby</a></div>
 <a class="btn" href="#kontakt">Dohodnúť stretnutie</a>
 </div>
 </nav>
@@ -57,23 +61,267 @@ nav .btn{min-height:42px;padding:0 18px}
 .hero figure{margin:0;position:relative}
 .hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .hero figcaption{position:absolute;left:16px;bottom:16px;background:rgba(43,26,20,.85);padding:10px 14px;border-radius:4px;font-size:14px;color:#ffffff}
-.hero figcaption b{color:var(--gold);font-family:"Playfair Display",Georgia,serif;font-size:18px}
+.hero figcaption b{color:var(--gold);font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:18px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
 </style>
 <header class="band hero" id="top">
 <div class="wrap">
 <div>
-<h1>Vyšší výnos.<br>Nulové starosti.</h1>
-<p class="lead">Vyťažte zo svojich nehnuteľností viac.</p>
-<p class="sub">O nájomníkov, opravy aj výšku nájmu sa postaráme my. Vy sa venujte tomu, na čom vám naozaj záleží.</p>
-<div class="ctas"><a class="btn" href="#kontakt">Dohodnúť stretnutie</a><a class="btn ghost" href="#vysledky">Pozrieť výsledky</a></div>
+<h1>Vy investujete.<br>My sa postaráme.</h1>
+<p class="lead">Komplexná správa nájomných bytov pre realitných investorov.</p>
+<p class="sub">Nájomníci, opravy aj výška nájmu sú na nás. A keď budete potrebovať viac, vyriešime aj prerábku, dizajn či krátkodobý prenájom.</p>
+<div class="ctas"><a class="btn" href="#kontakt">Dohodnúť stretnutie</a><a class="btn ghost" href="#sluzby">Ako spravujeme</a></div>
 </div>
 <figure>
-<img src="img/hero.jpg" alt="Obývačka bytu na Miletičovej po úprave: sivá rohová sedačka, biely stolík s kvetmi, koberec a béžové závesy">
-<figcaption>Miletičova, Bratislava · nájom <b>800 → 1 050 €</b></figcaption>
+<img src="img/novy-hero.jpg" alt="Svetlá obývačka s parketami, okrúhlym jedálenským stolom a terakotovými stoličkami v podvečernom slnku">
+<figcaption>Byt po našej úprave · <b>pripravený na nájom</b></figcaption>
 </figure>
 </div>
 </header>
+
+
+<style>
+.stats{background:var(--bg2);padding-block:clamp(28px,4vw,48px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.num{font-size:clamp(32px,4vw,48px)}
+.stats p:last-child{color:var(--soft);font-size:15px;margin-top:6px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats" aria-label="Naše čísla">
+<div class="wrap">
+<div><p class="num">1,3 mil. €</p><p>hodnota nášho portfólia</p></div>
+<div><p class="num">7 bytov</p><p>v našej správe</p></div>
+<div><p class="num">0</p><p>výpadkov nájmu</p></div>
+<div><p class="num">3 roky</p><p>v nehnuteľnostiach</p></div>
+</div>
+</section>
+
+<style>
+.svc .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.svc h3{padding-bottom:14px;border-bottom:2px solid var(--gold);margin-bottom:6px}
+.svc ul{list-style:none;margin:0;padding:0}
+.svc li{padding:16px 0;border-bottom:1px solid var(--line)}
+.svc li b{display:block;font-weight:600;margin-bottom:3px}
+.svc li span{color:var(--soft);font-size:15.5px}
+@media(max-width:900px){.svc .cols{grid-template-columns:1fr}}
+
+.feat{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:34px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 18px 20px}
+.fi{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:color-mix(in srgb,var(--bur) 10%,#fff);margin-bottom:16px}
+.fi svg{width:26px;height:26px;fill:none;stroke:var(--bur);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fc h3{font-size:22px;line-height:1.15;margin:0 0 8px;color:var(--ink)!important;border:0!important;padding:0!important}
+.fc p{margin:0;color:var(--soft);font-size:15.5px;line-height:1.55}
+.more-h{margin:40px 0 0;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bur)}
+.svc .cols{margin-top:14px}
+.svc li{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.info{position:relative;flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--bur);background:transparent;color:var(--bur);font:700 13px/1 Georgia,serif;font-style:italic;cursor:pointer;padding:0}
+.info:hover,.info:focus-visible,.info.open{background:var(--bur);color:#fff}
+.tip{position:absolute;right:-8px;bottom:calc(100% + 10px);width:min(280px,70vw);background:#2a1d18;color:#fff;font:400 14px/1.5 Figtree,sans-serif;font-style:normal;text-align:left;padding:12px 14px;border-radius:10px;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .2s,transform .2s;z-index:20}
+.tip::after{content:"";position:absolute;right:14px;top:100%;border:7px solid transparent;border-top-color:#2a1d18}
+.info:hover .tip,.info:focus-visible .tip,.info.open .tip{opacity:1;transform:none}
+@media(max-width:1100px){.feat{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feat{grid-template-columns:1fr}}
+</style>
+<section class="band svc" id="sluzby">
+<div class="wrap">
+<h2>Správa, pri ktorej nemusíte nič riešiť</h2>
+<p class="lead">Jeden kontakt, jeden report za štvrťrok. O všetko ostatné sa postaráme.</p>
+<div class="feat" id="feat"></div>
+<p class="more-h">A k tomu ďalej</p>
+<div class="cols" id="cols"></div>
+</div>
+</section>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.big{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;font-size:clamp(40px,5vw,68px);line-height:1;margin:18px 0 22px;white-space:nowrap}
+.big span{color:var(--gold-ink)}
+.facts{display:flex;flex-wrap:wrap;gap:28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:22px}
+.facts b{display:block;font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:28px;color:var(--gold-ink)}
+.facts span{font-size:14px;color:var(--soft)}
+.pp{display:grid;grid-template-rows:auto auto;gap:8px}
+.pp figure{margin:0;position:relative}
+.pp img{width:100%;object-fit:cover;border-radius:4px}
+.pp .a img{aspect-ratio:16/7}.pp .b img{aspect-ratio:16/10}
+.tag{position:absolute;left:12px;top:12px;padding:4px 12px;font-size:14px;font-weight:600;border-radius:3px;background:var(--deep);color:#ffffff}
+.tag.po{background:var(--gold);color:#2b1a14}
+@media(max-width:860px){.story .wrap{grid-template-columns:1fr}}
+
+.rent{display:flex;align-items:center;gap:clamp(10px,1.4vw,18px);margin:22px 0 24px}
+.rent>div{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px 14px;box-shadow:0 14px 30px -18px rgba(60,20,20,.35)}
+.r-l{font:700 12px/1 Figtree,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.r-n{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;line-height:1;white-space:nowrap;font-size:clamp(34px,4vw,54px)}
+.r-m{font-size:13px;color:var(--soft)}
+.r-pred{border-left:4px solid #b5aaa2!important}
+.r-pred .r-l,.r-pred .r-n{color:#9a8d85}
+.r-po{border-left:4px solid var(--bur)!important}
+.r-po .r-l,.r-po .r-n{color:var(--bur)}
+.r-ar{flex:none}
+.r-ar svg{display:block;width:clamp(28px,3vw,40px);height:auto;fill:none;stroke:var(--bur);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:480px){.rent{flex-wrap:wrap}}
+</style>
+<section class="band story" id="pribeh">
+<div class="wrap">
+<div>
+<h2>Dostaneme z vášho bytu maximum</h2>
+<p class="lead">Byt na Miletičovej v Bratislave sme pred novým nájomníkom upravili podľa nášho návrhu, nastagovali a nafotili. Úpravy stáli menej ako 100 €.</p>
+<div class="rent">
+<div class="r-pred"><span class="r-l">Nájom pred</span><span class="r-n">800 €</span><span class="r-m">mesačne</span></div>
+<span class="r-ar" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M2 12h42M34 3l10 9-10 9"/></svg></span>
+<div class="r-po"><span class="r-l">Nájom po</span><span class="r-n">1 050 €</span><span class="r-m">mesačne</span></div>
+</div>
+<div class="facts"><div><b>+31 %</b><span>vyšší nájom</span></div><div><b>do 100 €</b><span>za úpravy</span></div><div><b>2 dni</b><span>do prenájmu</span></div></div>
+<p>Pri každej výmene nájomníka navrhneme úpravy, aby byt zarábal naplno. Keď treba nájom zvýšiť výraznejšie, komunikujeme to s nájomníkom my a navrhneme mu protihodnotu.</p>
+</div>
+<div class="pp">
+<figure class="b solo"><img src="img/mil-po-pro.jpg" alt="Obývačka na Miletičovej po našej úprave"><span class="tag po">Po úprave</span></figure>
+</div>
+</div>
+</section>
+
+<style>
+.res{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.card{background:var(--card);border-radius:6px;overflow:hidden}
+.card .imgs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}
+.card .imgs img{width:100%;height:300px;object-fit:cover}
+.card .t{padding:24px 26px 28px}
+.card .place{color:var(--gold-ink);font-weight:600;font-size:15px}
+.card .price{font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:40px;font-weight:600;margin:6px 0 8px}
+.card .t p:last-child{color:var(--soft)}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.card .imgs img{height:240px}}
+
+.pj-head{display:flex;align-items:center;justify-content:flex-end;margin-top:30px}
+.pj-hint{margin:0;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bur)}
+.pj-nav{display:flex;gap:10px}
+.pj-btn{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--bur);background:transparent;color:var(--bur);font-size:20px;cursor:pointer;transition:.2s}
+.pj-btn:hover{background:var(--bur);color:#fff}
+.pj-track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 26px;margin-top:4px;scrollbar-width:thin;scrollbar-color:var(--bur) transparent}
+.pj-card{flex:0 0 min(440px,82vw);scroll-snap-align:start;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit;color:inherit;transition:transform .3s,box-shadow .3s}
+.pj-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -22px rgba(60,20,20,.45)}
+.pj-img{position:relative;display:block;aspect-ratio:4/3;overflow:hidden}
+.pj-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pj-card:hover .pj-img img{transform:scale(1.04)}
+.pj-more{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--bur);font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px}
+.pj-t{display:block;padding:20px 22px 24px}
+.pj-t>span{display:block}
+.pj-place{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;font-size:26px;line-height:1.1}
+.pj-city{color:var(--bur);font-weight:600;font-size:14px;margin-top:4px}
+.pj-price{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;font-size:38px;color:var(--bur);margin:10px 0 6px}
+.pj-line{color:var(--soft);font-size:15.5px}
+.pj-dlg{width:min(1080px,94vw);max-height:92vh;border:0;border-radius:16px;padding:0;background:var(--bg);color:var(--ink);overflow:auto}
+.pj-dlg::backdrop{background:rgba(28,19,17,.7)}
+.pj-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:44px;height:44px;border-radius:50%;border:0;background:var(--bur);color:#fff;font-size:26px;cursor:pointer;z-index:2}
+#pjBody{padding:clamp(22px,4vw,44px)}
+.pj-dh h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:clamp(32px,4vw,48px);margin:4px 0 10px;color:var(--ink)}
+.pj-dh .pj-city{margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.pj-dt{color:var(--soft);font-size:17px;max-width:640px;margin:0}
+.pj-facts{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0}
+.pj-facts div{flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--bur);border-radius:12px;padding:14px 18px}
+.pj-facts b{display:block;font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:30px;color:var(--bur)}
+.pj-facts span{color:var(--soft);font-size:14px}
+.pj-steps{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 26px;counter-reset:s}
+.pj-steps li{counter-increment:s;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 8px;font-size:14px;font-weight:600}
+.pj-steps li span{width:24px;height:24px;border-radius:50%;background:var(--bur);color:#fff;display:grid;place-items:center;font-size:12px}
+.pj-steps li span::before{content:counter(s)}
+.pj-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.pj-gal figure{position:relative;margin:0;border-radius:10px;overflow:hidden;aspect-ratio:4/3}
+.pj-gal img{width:100%;height:100%;object-fit:cover}
+.pj-gal figcaption{position:absolute;left:10px;top:10px;background:#2a1d18;color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px}
+.pj-gal figcaption.po{background:var(--bur)}
+</style>
+<section class="band res" id="vysledky">
+<div class="wrap">
+<h2>Najvyšší nájom v lokalite.<br>Bez mesiacov čakania.</h2>
+<p class="lead">Dobre pripravený byt si nájomník vyberie aj za vyššiu cenu. Staging, fotky a inzerát robíme tak, aby sa o byt ľudia hlásili sami.</p>
+<div class="pj-head"><span></span><div class="pj-nav"><button type="button" class="pj-btn" data-d="-1" aria-label="Predchádzajúci">←</button><button type="button" class="pj-btn" data-d="1" aria-label="Ďalší">→</button></div></div>
+<div class="pj-track" id="pjTrack"></div>
+</div>
+</section>
+<dialog class="pj-dlg" id="pjDlg" aria-label="Detail bytu"><button type="button" class="pj-x" aria-label="Zavrieť">×</button><div id="pjBody"></div></dialog>
+<script>
+(()=>{
+const P=[
+{id:"hod",place:"Hodžova",city:"Trenčín – Sihoť",price:"750 €",line:"Kompletná prerábka, staging a prenájom bez čakania.",
+ facts:[["750 €","mesačný nájom"],["Kompletná","prerábka"],["0","výpadkov nájmu"]],
+ text:"Byt sme kompletne prerobili, nastagovali a nafotili tak, aby si ho nájomník vybral hneď.",
+ imgs:[0,1,2,3],pred:[4,5,6,7]},
+{id:"han",place:"Hanulova",city:"Bratislava – Dúbravka",price:"710 €",line:"5 obhliadok, prenajaté za 2 dni.",
+ facts:[["710 €","mesačný nájom"],["5","obhliadok"],["2 dni","do prenájmu"]],
+ text:"Byt sme kompletne prerobili a nastagovali. Na obhliadky prišlo päť záujemcov a do dvoch dní bol prenajatý.",
+ imgs:[0,1,2,3],pred:[4,5]},
+{id:"par",place:"Š. Pártošovej",city:"Žiar nad Hronom",price:"750 €",line:"Najdrahší 3-izbák v Žiari, nájomník do 7 dní.",
+ facts:[["750 €","mesačný nájom"],["1 300","ľudí videlo inzerát"],["7 dní","do prenájmu"]],
+ text:"Kompletná rekonštrukcia podľa nášho návrhu. Z 2-izbového bytu sme spravili 3-izbový a dnes je to najdrahší prenajatý 3-izbák v Žiari nad Hronom.",
+ imgs:[0,1,2,3,6],pred:[4,5]},
+{id:"snp",place:"SNP",city:"Žiar nad Hronom",price:"720 €",line:"Kompletná rekonštrukcia, nájomníci predĺžili zmluvu.",
+ facts:[["720 €","mesačný nájom"],["Kompletná","rekonštrukcia"],["0","výpadkov nájmu"]],
+ text:"Byt sme v roku 2025 kompletne zrekonštruovali. Nájomníci sú spokojní a zmluvu si predĺžili.",
+ imgs:[0,1,2,3,4],pred:[5,6,7,8]}];
+const steps=["Obhliadka a meranie","Návrh a rozpočet","Rekonštrukcia","Staging a fotky","Prenájom","Správa"];
+const src=(p,i)=>`img/pr-${p.id}-${i}.jpg`;
+const tr=document.getElementById("pjTrack");
+tr.innerHTML=P.map((p,n)=>`<button type="button" class="pj-card" data-n="${n}"><span class="pj-img"><img src="${src(p,0)}" alt="${p.place}, ${p.city} po našej úprave" loading="lazy"><span class="pj-more">Pozrieť projekt +</span></span><span class="pj-t"><span class="pj-place">${p.place}</span><span class="pj-city">${p.city}</span><span class="pj-price">${p.price}</span><span class="pj-line">${p.line}</span></span></button>`).join("");
+document.querySelectorAll(".pj-btn").forEach(b=>b.onclick=()=>{const c=tr.querySelector(".pj-card");tr.scrollBy({left:(+b.dataset.d)*(c.offsetWidth+24),behavior:"smooth"})});
+const dlg=document.getElementById("pjDlg"),body=document.getElementById("pjBody");
+const open=n=>{const p=P[n];
+ body.innerHTML=`<div class="pj-dh"><p class="pj-city">${p.city}</p><h3>${p.place}</h3><p class="pj-dt">${p.text}</p></div>
+ <div class="pj-facts">${p.facts.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("")}</div>
+ <ol class="pj-steps">${steps.map(s=>`<li><span></span>${s}</li>`).join("")}</ol>
+ <div class="pj-gal">${p.imgs.map(i=>`<figure><img src="${src(p,i)}" alt="${p.place} po úprave"><figcaption class="po">Po</figcaption></figure>`).join("")}${p.pred.map(i=>`<figure><img src="${src(p,i)}" alt="${p.place} pred úpravou"><figcaption>Pred</figcaption></figure>`).join("")}</div>`;
+ dlg.showModal();dlg.scrollTop=0};
+tr.addEventListener("click",e=>{const c=e.target.closest(".pj-card");if(c)open(+c.dataset.n)});
+dlg.querySelector(".pj-x").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+})();
+</script>
+
+<style>
+.price-band{background:var(--deep);color:#ffffff}
+.price-band .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.amount{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;font-size:clamp(90px,13vw,170px);line-height:.95}
+.price-band .per{font-size:22px;color:#f1dfe3;margin-top:10px}
+.price-band .note{color:#ecd3d9;margin-top:10px;font-size:15px}
+.checks{list-style:none;margin:0;padding:0}
+.checks li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:17.5px}
+.checks li:first-child{border-top:1px solid rgba(255,255,255,.18)}
+.checks svg{flex:none;margin-top:4px}
+@media(max-width:820px){.price-band .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band price-band" id="cena">
+<div class="wrap">
+<div>
+<h2>Cena</h2>
+<p class="amount">59 €</p>
+<p class="per">mesačne za byt</p>
+<p class="note">Pevná suma bez ohľadu na výšku nájmu.</p>
+</div>
+<ul class="checks" id="checks"></ul>
+</div>
+</section>
+
+<style>
+.sol .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:36px}
+.sol .s{background:var(--card);padding:30px 30px 32px;border-radius:6px}
+.sol .s.key{background:var(--deep);color:#ffffff}
+.sol .s.key p{color:#f1dfe3}
+.sol h3{font-size:28px;margin-bottom:10px}
+.sol .s p{color:var(--soft)}
+@media(max-width:760px){.sol .grid{grid-template-columns:1fr}}
+.s.key .deal{border-color:rgba(255,255,255,.7);color:#fff}
+.s{display:flex;flex-direction:column;align-items:flex-start}.s .deal{margin-top:auto;padding-top:6px}.s p{margin-bottom:14px}
+.deal{display:inline-block;margin-top:12px;padding:6px 12px;border:1.5px solid var(--bur);border-radius:999px;color:var(--bur);font-size:13px;font-weight:700;letter-spacing:.02em}
+</style>
+<section class="band sol res" id="riesenia">
+<div class="wrap">
+<h2>Keď budete chcieť viac</h2>
+<p class="lead">Klienti, ktorým spravujeme byty, s nami riešia aj všetko ostatné. Pod jednou strechou a s ľuďmi, ktorých už poznajú.</p>
+<div class="grid" id="sol"></div>
+</div>
+</section>
+
+
 <style>
 .journey{background:#fff;position:relative;padding:0}
 .j-head{max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,112px) max(5vw,16px) 0}
@@ -86,11 +334,11 @@ nav .btn{min-height:42px;padding:0 18px}
 .j-bar{display:none}
 .j-step{padding:28px 0;border-top:1px solid var(--line)}
 .j-step img.j-inl{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin-top:16px}
-.j-num{font-family:"Playfair Display",Georgia,serif;font-size:15px;font-weight:700;color:var(--gold-ink);letter-spacing:.08em}
+.j-num{font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:15px;font-weight:700;color:var(--gold-ink);letter-spacing:.08em}
 .j-step h3{font-size:clamp(28px,3.2vw,44px);margin-top:10px;line-height:1.08}
 .j-step p{margin-top:14px;color:var(--soft);font-size:17px;max-width:40ch}
 .j-big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:22px}
-.j-big b{font-family:"Playfair Display",Georgia,serif;font-size:clamp(52px,6vw,84px);line-height:1;color:var(--deep);white-space:nowrap}
+.j-big b{font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:clamp(52px,6vw,84px);line-height:1;color:var(--deep);white-space:nowrap}
 .j-big>span{font-size:15px;color:var(--soft)}
 .j-facts{display:flex;gap:24px;flex-wrap:wrap;margin-top:14px;font-size:15px;color:var(--ink)}
 .j-facts b{font-weight:700}
@@ -100,6 +348,8 @@ nav .btn{min-height:42px;padding:0 18px}
 .journey.live .j-media{display:block;position:relative;height:min(76vh,760px);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(43,26,20,.35);order:2;background:var(--bg2)}
 .journey.live .j-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.1s ease,transform 7s cubic-bezier(.2,.6,.2,1)}
 .journey.live .j-media img.on{opacity:1;transform:scale(1)}
+.journey.live .j-media img.plan{object-fit:contain;background:#b0b6b6;padding:clamp(12px,2vw,28px)}
+.j-step img.j-inl.plan{object-fit:contain;background:#b0b6b6}
 .j-chip{position:absolute;left:18px;top:18px;z-index:2;background:rgba(43,26,20,.78);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
 .j-place{position:absolute;left:18px;bottom:16px;z-index:2;color:#fff;font-size:14px;font-weight:600;text-shadow:0 1px 12px rgba(0,0,0,.6)}
 .journey.live .j-text{position:relative;height:min(76vh,760px);display:flex;flex-direction:column;justify-content:center}
@@ -131,54 +381,54 @@ nav .btn{min-height:42px;padding:0 18px}
 </style>
 <section class="journey" id="cesta" aria-labelledby="cesta-h">
 <div class="j-head">
-<p class="j-eyebrow">Všetko na jednom mieste</p>
-<h2 id="cesta-h">Od kúpy po pravidelný príjem</h2>
-<p>Takto prešiel celou cestou byt na Pártošovej v Žiari nad Hronom. Vy riešite len to, či do toho ísť.</p>
+<p class="j-eyebrow">Renew-to-Rent v praxi</p>
+<h2 id="cesta-h">Zo starého bytu najžiadanejší v meste</h2>
+<p>Byt na Pártošovej v Žiari nad Hronom: návrh, prerábka, prenájom a dnes ho spravujeme.</p>
 </div>
 <div class="j-track">
 <div class="j-stage">
 <div class="j-media" aria-hidden="true">
 <span class="j-chip" id="j-chip">Pred</span>
 <img src="img/par-kpred.jpg" alt="" class="on">
-<img src="img/par-bpred.jpg" alt="">
-<img src="img/par-kpo.jpg" alt="">
-<img src="img/par-spal.jpg" alt="">
-<img src="img/par-chod.jpg" alt="">
+<img src="img/par-navrh.jpg" alt="" class="plan">
+<img src="img/par-bur.jpg" alt="">
+<img src="img/par-jedalen.jpg" alt="">
+<img src="img/par-kuchyna.jpg" alt="">
 <span class="j-place">Pártošovej, Žiar nad Hronom</span>
 </div>
 <div class="j-text">
-<div class="j-bar" aria-hidden="true"><div class="on"><i><u></u></i>Výber</div><div><i><u></u></i>Prerábka</div><div><i><u></u></i>Dizajn</div><div><i><u></u></i>Prenájom</div><div><i><u></u></i>Správa</div></div>
+<div class="j-bar" aria-hidden="true"><div class="on"><i><u></u></i>Pôvodný stav</div><div><i><u></u></i>Návrh</div><div><i><u></u></i>Prerábka</div><div><i><u></u></i>Prenájom</div><div><i><u></u></i>Správa</div></div>
 <div class="j-step on" data-chip="Pred">
-<span class="j-num">01 · Výber</span>
-<h3>Nájdeme byt s potenciálom</h3>
-<p>Stará linka a pôvodné obklady. My vidíme, čo z bytu môže byť a koľko raz prinesie.</p>
+<span class="j-num">01 · Pôvodný stav</span>
+<h3>Vidíme, čo z bytu bude</h3>
+<p>Pôvodná linka a kachličky zo sedemdesiatych rokov. Pre nás byt, ktorý môže byť najžiadanejší v meste.</p>
 <img class="j-inl" src="img/par-kpred.jpg" alt="Pôvodná kuchyňa s hnedou linkou a starým obkladom">
 </div>
+<div class="j-step" data-chip="Návrh">
+<span class="j-num">02 · Návrh</span>
+<h3>Navrhneme ho do detailu</h3>
+<p>Interiérová dizajnérka pripraví návrh, vyberie materiály aj nábytok. Viete presne, čo dostanete, ešte pred prvým zásahom.</p>
+<img class="j-inl plan" src="img/par-navrh.jpg" alt="Pôdorys bytu z návrhu dizajnérky: spálňa, kuchyňa, kúpeľňa a obývačka s jedálenským stolom">
+</div>
 <div class="j-step" data-chip="Počas prerábky">
-<span class="j-num">02 · Prerábka</span>
-<h3>Prerobíme ho za 3 mesiace</h3>
-<p>Remeselníci, rozpočet aj termíny. Postavíme to my, vy nemusíte byť pri ničom.</p>
-<img class="j-inl" src="img/par-bpred.jpg" alt="Kúpeľňa počas búracích prác">
+<span class="j-num">03 · Prerábka</span>
+<h3>Prerábku vybavíme celú</h3>
+<p>Remeselníci, rozpočet aj termíny podľa návrhu. Nemusíte byť pri ničom, dostávate len fotky z postupu.</p>
+<img class="j-inl" src="img/par-bur.jpg" alt="Kúpeľňa počas búracích prác">
 </div>
-<div class="j-step" data-chip="Po">
-<span class="j-num">03 · Dizajn</span>
-<h3>Navrhneme ho, aby sa páčil</h3>
-<p>Interiérová dizajnérka, nová kuchyňa, staging a fotky, ktoré predávajú.</p>
-<img class="j-inl" src="img/par-kpo.jpg" alt="Nová svetlá kuchyňa s drevenými skrinkami">
-</div>
-<div class="j-step" data-chip="Prenajaté">
+<div class="j-step" data-chip="Po rekonštrukcii · prenajaté">
 <span class="j-num">04 · Prenájom</span>
-<h3>Prenajmeme ho draho a rýchlo</h3>
-<div class="j-big"><b><span class="j-count" data-to="750">750</span> €</b><span>mesačne, najdrahší 3-izbák v meste</span></div>
-<div class="j-facts"><span><b>1 300</b> zhliadnutí</span><span>prenajaté <b>v ten istý týždeň</b></span></div>
-<img class="j-inl" src="img/par-spal.jpg" alt="Spálňa s čalúnenou posteľou">
+<h3>Najdrahší v meste. Prenajatý za týždeň.</h3>
+<div class="j-big"><b><span class="j-count" data-to="750">750</span> €</b><span>mesačne</span></div>
+<div class="j-facts"><span><b>1 300</b> ľudí videlo inzerát</span><span>nájomník <b>do 7 dní</b></span></div>
+<img class="j-inl" src="img/par-jedalen.jpg" alt="Pohľad z kuchyne do jedálne s okrúhlym stolom a knižnicou">
 </div>
 <div class="j-step" data-chip="V správe">
 <span class="j-num">05 · Správa</span>
-<h3>A potom sa staráme o všetko</h3>
-<p>Nájomník, opravy aj výška nájmu. Vy len dostávate peniaze na účet.</p>
+<h3>A dnes ho spravujeme</h3>
+<p>Nájomník, opravy aj výška nájmu sú na nás. Majiteľovi každý mesiac príde nájom na účet a nemusí vôbec nič riešiť.</p>
 <div class="j-big"><b>59 €</b><span>mesačne za byt</span></div>
-<img class="j-inl" src="img/par-chod.jpg" alt="Chodba s bielou vstavanou skriňou">
+<img class="j-inl" src="img/par-kuchyna.jpg" alt="Nová kuchyňa v drevenom dekore s bielymi skrinkami">
 </div>
 </div>
 </div>
@@ -203,167 +453,14 @@ if(motion){
  document.querySelectorAll(".band:not(.hero) .wrap > *").forEach(el=>{el.classList.add("rv");io.observe(el)});
 }
 }
-</script>
-
-
-<style>
-.stats{background:var(--bg2);padding-block:clamp(28px,4vw,48px)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.num{font-size:clamp(32px,4vw,48px)}
-.stats p:last-child{color:var(--soft);font-size:15px;margin-top:6px}
-@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="band stats" aria-label="Naše čísla">
-<div class="wrap">
-<div><p class="num">900 000 €</p><p>hodnota nášho portfólia, ďalšie byty v procese</p></div>
-<div><p class="num">5 bytov</p><p>v našej správe, všetky prenajaté</p></div>
-<div><p class="num">0</p><p>výpadkov nájmu</p></div>
-<div><p class="num">3 roky</p><p>v nehnuteľnostiach</p></div>
-</div>
-</section>
-
-<style>
-.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
-.big{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(40px,5vw,68px);line-height:1;margin:18px 0 22px;white-space:nowrap}
-.big span{color:var(--gold-ink)}
-.facts{display:flex;flex-wrap:wrap;gap:28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:22px}
-.facts b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:28px;color:var(--gold-ink)}
-.facts span{font-size:14px;color:var(--soft)}
-.pp{display:grid;grid-template-rows:auto auto;gap:8px}
-.pp figure{margin:0;position:relative}
-.pp img{width:100%;object-fit:cover;border-radius:4px}
-.pp .a img{aspect-ratio:16/7}.pp .b img{aspect-ratio:16/10}
-.tag{position:absolute;left:12px;top:12px;padding:4px 12px;font-size:14px;font-weight:600;border-radius:3px;background:var(--deep);color:#ffffff}
-.tag.po{background:var(--gold);color:#2b1a14}
-@media(max-width:860px){.story .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band story" id="pribeh">
-<div class="wrap">
-<div>
-<h2>Neuspokojíme sa s málom</h2>
-<p class="lead">Byt na Miletičovej v Bratislave sme pred novým nájmom upravili za menej ako 100 €.</p>
-<p class="big">800 → <span>1 050 €</span></p>
-<div class="facts"><div><b>+31 %</b><span>vyšší nájom</span></div><div><b>do 100 €</b><span>za úpravy</span></div><div><b>2 dni</b><span>do prenájmu</span></div></div>
-<p>Pri každej výmene nájomníka navrhneme malé úpravy, ktoré zvýšia nájom. Keď treba nájom zvýšiť výraznejšie, komunikujeme to s nájomníkom my a navrhneme mu protihodnotu.</p>
-</div>
-<div class="pp">
-<figure class="a"><img src="img/mil-pred.jpg" alt="Miletičova pred úpravou: prázdny biely priestor so stoličkami a kuchynskou linkou"><span class="tag">Pred</span></figure>
-<figure class="b"><img src="img/hero.jpg" alt="Miletičova po úprave: útulná obývačka so sedačkou, kobercom a závesmi"><span class="tag po">Po</span></figure>
-</div>
-</div>
-</section>
-
-<style>
-.res{background:var(--bg2)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
-.card{background:var(--card);border-radius:6px;overflow:hidden}
-.card .imgs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}
-.card .imgs img{width:100%;height:300px;object-fit:cover}
-.card .t{padding:24px 26px 28px}
-.card .place{color:var(--gold-ink);font-weight:600;font-size:15px}
-.card .price{font-family:"Playfair Display",Georgia,serif;font-size:40px;font-weight:600;margin:6px 0 8px}
-.card .t p:last-child{color:var(--soft)}
-@media(max-width:760px){.cards{grid-template-columns:1fr}.card .imgs img{height:240px}}
-</style>
-<section class="band res" id="vysledky">
-<div class="wrap">
-<h2>Prenajímame draho. A rýchlo.</h2>
-<p class="lead">Všetky naše byty patria k najdrahším v lokalite, a aj tak sa prenajmú rýchlo. Rozhoduje príprava: staging, profesionálne fotky a dobrý inzerát.</p>
-<div class="cards">
-<article class="card">
-<div class="imgs"><img src="img/han-pred.jpg" alt="Hanulova pred úpravou: kuchyňa s tyrkysovými skrinkami"><img src="img/han-po.jpg" alt="Hanulova po úprave: spálňa s posteľou a pracovným stolom"></div>
-<div class="t"><p class="place">Hanulova, Dúbravka</p><p class="price">710 €</p><p>5 obhliadok, prenajaté za 2 dni.</p></div>
-</article>
-<article class="card">
-<div class="imgs"><img src="img/par-spal.jpg" alt="Pártošovej po rekonštrukcii: spálňa s čalúnenou posteľou a parketovou podlahou"></div>
-<div class="t"><p class="place">Pártošovej, Žiar nad Hronom</p><p class="price">750 €</p><p>Najdrahší 3-izbový byt v meste. A predsa 1 300 zhliadnutí inzerátu a prenajaté v ten istý týždeň.</p></div>
-</article>
-</div>
-</div>
-</section>
-
-<style>
-.svc .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
-.svc h3{padding-bottom:14px;border-bottom:2px solid var(--gold);margin-bottom:6px}
-.svc ul{list-style:none;margin:0;padding:0}
-.svc li{padding:16px 0;border-bottom:1px solid var(--line)}
-.svc li b{display:block;font-weight:600;margin-bottom:3px}
-.svc li span{color:var(--soft);font-size:15.5px}
-@media(max-width:900px){.svc .cols{grid-template-columns:1fr}}
-</style>
-<section class="band svc" id="sluzby">
-<div class="wrap">
-<h2>Čo za vás riešime</h2>
-<p class="lead">Všetko na jednom mieste. Vy máte jeden kontakt a raz za štvrťrok si prečítate report.</p>
-<div class="cols" id="cols"></div>
-</div>
-</section>
-
-<style>
-.price-band{background:var(--deep);color:#ffffff}
-.price-band .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
-.amount{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(90px,13vw,170px);line-height:.95}
-.price-band .per{font-size:22px;color:#f1dfe3;margin-top:10px}
-.price-band .note{color:#ecd3d9;margin-top:10px;font-size:15px}
-.checks{list-style:none;margin:0;padding:0}
-.checks li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:17.5px}
-.checks li:first-child{border-top:1px solid rgba(255,255,255,.18)}
-.checks svg{flex:none;margin-top:4px}
-@media(max-width:820px){.price-band .wrap{grid-template-columns:1fr}}
-</style>
-<section class="band price-band" id="cena">
-<div class="wrap">
-<div>
-<h2>Cena</h2>
-<p class="amount">59 €</p>
-<p class="per">mesačne za byt</p>
-<p class="note">Pevná suma bez ohľadu na výšku nájmu.</p>
-</div>
-<ul class="checks" id="checks"></ul>
-</div>
-</section>
-
-<style>
-.sol .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:36px}
-.sol .s{background:var(--card);padding:30px 30px 32px;border-radius:6px}
-.sol .s.key{background:var(--deep);color:#ffffff}
-.sol .s.key p{color:#f1dfe3}
-.sol h3{font-size:28px;margin-bottom:10px}
-.sol .s p{color:var(--soft)}
-@media(max-width:760px){.sol .grid{grid-template-columns:1fr}}
-</style>
-<section class="band sol res" id="riesenia">
-<div class="wrap">
-<h2>Komplexné riešenia pre váš biznis</h2>
-<p class="lead">Keď budete chcieť viac ako správu, sme váš partner pre celý byt.</p>
-<div class="grid" id="sol"></div>
-</div>
-</section>
-
-<style>
-.ba .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
-.ba .duo{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.ba figure{margin:0;position:relative}
-.ba img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
-.ba h3{margin-top:14px;font-size:19px}
-@media(max-width:900px){.ba .row{grid-template-columns:1fr}}
-</style>
-<section class="band ba" id="pred-po">
-<div class="wrap">
-<h2>Kompletná premena bytu</h2>
-<p class="lead">Renew-to-Rent v praxi: byt na Pártošovej v Žiari nad Hronom.</p>
-<div class="row" id="ba"></div>
-</div>
-</section>
-
-<style>
+</script><style>
 .gal{background:var(--bg2)}
 .gal .head{display:flex;align-items:end;gap:16px;flex-wrap:wrap}
 .gal .nav{margin-left:auto;display:flex;gap:10px}
 .gal button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
 .strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:10px}
-.strip figure{margin:0;flex:0 0 min(78vw,520px);scroll-snap-align:start}
-.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.strip figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
+.strip img{display:block;height:min(58vh,460px);width:auto;max-width:86vw;object-fit:cover;border-radius:6px}
 .strip figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 </style>
 <section class="band gal" id="galeria">
@@ -381,37 +478,75 @@ if(motion){
 footer{background:#2b1a14;color:#ecd3d9;padding:28px max(5vw,16px);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer .logo{font-size:20px;color:#ffffff}
+.ct{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:12px;font-size:17px}
+.team{display:flex;justify-content:center;gap:clamp(30px,8vw,120px);flex-wrap:wrap;margin-top:34px}
+.tm{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:240px}
+.ct-foto{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85);box-shadow:0 12px 30px -12px rgba(0,0,0,.5);margin-bottom:8px}
+.ct-foto.ph{display:grid;place-items:center;background:rgba(255,255,255,.12);font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:40px;color:#fff}
+.ct-role{margin:0;font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.ct-name{margin:0;font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;font-size:22px}
+.ct a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;opacity:.9}
+.ct a:hover{opacity:1}
 </style>
 <section class="band contact" id="kontakt">
 <div class="wrap">
 <h2>Začnime jedným bytom.</h2>
 <p class="lead">Pozrieme sa na váš byt, navrhneme úpravy a nájom podľa trhu. O 3 mesiace sa spolu pozrieme na výsledky.</p>
 <a class="btn" href="mailto:marek@byts.sk?subject=Spr%C3%A1va%20bytu">Napíšte nám</a>
-<span class="mail">marek@byts.sk · Marek Novák</span>
+<div class="team">
+<div class="tm">
+<img class="ct-foto" src="img/marek.jpg" alt="Bc. Marek Novák" width="120" height="120">
+<p class="ct-name">Bc. Marek Novák</p>
+<p class="ct-role">Správa bytov</p>
+<div class="ct">
+<a href="tel:+421904133133">0904 133 133</a>
+<a href="mailto:marek@byts.sk">marek@byts.sk</a>
+</div>
+</div>
+<div class="tm">
+<span class="ct-foto ph" aria-hidden="true">AP</span>
+<p class="ct-name">Ing. Alžbeta Potočková</p>
+<p class="ct-role">Interiérová dizajnérka</p>
+<div class="ct">
+<a href="mailto:sprava@byts.sk">sprava@byts.sk</a>
+</div>
+</div>
+</div>
 </div>
 </section>
-<footer><div class="wrap"><span class="logo">BYT<span style="color:var(--gold)">(s)</span></span><span>Aktívna správa nájomných bytov · Komplexné riešenia pre realitných investorov</span><span>© 2026</span></div></footer>
+<footer><div class="wrap"><span class="logo">BYT<span style="color:var(--gold);font-style:italic">(s)</span></span><span>Aktívna správa nájomných bytov · Komplexné riešenia pre realitných investorov</span><span>© 2026</span></div></footer>
 
 <script>
 {
 const svc=[
- ["Nájomník",[["Fotky a inzerát","Staging, profesionálne fotky a inzercia, aby sa byt prenajal rýchlo a za dobrú cenu."],["Výber nájomníka","Dotazník a obhliadky. Odporučíme vám 3 najlepších uchádzačov."],["Zmluva a odovzdanie","Nájomná zmluva a odovzdávací protokol s fotkami a stavmi meračov."],["Darček pre nového nájomníka","Spokojný nájomník sa o byt lepšie stará a zostáva dlhšie."]]],
- ["Prevádzka",[["Linka pre nájomníkov 24/7","Nájomník volá nám, nie vám. Havárie riešime hneď."],["Opravy bez starostí","Zariadime remeselníka a pošleme vám 2 cenové ponuky. Bežné výmeny bez prirážky."],["Energie a vyúčtovania","Prepisy, zálohy a ročné vyúčtovania so správcom domu."],["Keď nájomník neplatí","Jasný postup krok za krokom. Nemusíte nikoho naháňať."],["Report a dokumenty","Štvrťročný prehľad nájmu, platieb a opráv. Zmluvy a faktúry vždy po ruke."]]],
+ ["Nájomník",[["Fotky a inzerát","Staging, profesionálne fotky a inzercia, aby sa byt prenajal rýchlo a za dobrú cenu."],["Výber nájomníka","Dotazník a obhliadky. Odporučíme vám 3 najlepších uchádzačov."],["Zmluva a odovzdanie","Nájomná zmluva a odovzdávací protokol s fotkami a stavmi meračov."],["Darček pre nového nájomníka","Spokojný nájomník sa o byt lepšie stará a zostáva dlhšie."],["Kontrola stavu bytu","Pravidelne byt skontrolujeme a pošleme vám fotky. Drobnosti zachytíme skôr, než z nich bude veľká oprava."]]],
+ ["Prevádzka",[["Linka pre nájomníkov 24/7","Nájomník volá nám, nie vám. Havárie aj otázky riešime hneď."],["Opravy bez starostí","Zariadime remeselníka a pošleme vám 2 cenové ponuky. Bežné výmeny bez prirážky."],["Energie a vyúčtovania","Prepisy, zálohy a ročné vyúčtovania so správcom domu."],["Keď nájomník neplatí","Jasný postup krok za krokom. Nemusíte nikoho naháňať."],["Report a dokumenty","Štvrťročný prehľad nájmu, platieb a opráv. Zmluvy a faktúry vždy po ruke."]]],
  ["Výnos",[["Ročná revízia nájmu","Raz ročne porovnáme nájom s trhom a navrhneme úpravu na základe dát."],["Úpravy pri výmene nájomníka","Malé úpravy, ktoré zvýšia nájom. Ako na Miletičovej."],["Zvýšenie nájmu komunikujeme my","Keď treba nájom zvýšiť výraznejšie, dohodneme sa s nájomníkom a navrhneme protihodnotu."],["Ocenenie bytu","Každý rok viete, koľko váš byt reálne stojí."]]]
 ];
-document.getElementById("cols").innerHTML=svc.map(([h,items])=>`<div><h3>${h}</h3><ul>${items.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join("")}</ul></div>`).join("");
+const ic={
+ user:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7 1.6 0 3 .5 4.2 1.4"/><path d="M15.5 18.5l2 2 4-4.5"/></svg>',
+ tool:'<svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.6-.4-.4-2.6z"/></svg>',
+ phone:'<svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/><path d="M15 3.5a6 6 0 0 1 5.5 5.5"/></svg>',
+ cam:'<svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></svg>',
+ up:'<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>'};
+const feat=[["cam","Staging, fotky a inzerát","Fotky a inzerát"],["user","Preverený nájomník","Výber nájomníka"],["tool","Opravy bez starostí","Opravy bez starostí"],["phone","Linka 24/7 pre nájomníkov","Linka pre nájomníkov 24/7"],["up","Nájom vždy podľa trhu","Ročná revízia nájmu"]];
+const all=Object.fromEntries(svc.flatMap(([h,items])=>items));
+const featText={"Fotky a inzerát":"Byt nachystáme, nafotíme a napíšeme inzerát, ktorý predáva. Tak z neho dostanete maximum.","Ročná revízia nájmu":"Raz ročne porovnáme nájom s trhom. Keď treba zvýšiť, dohodneme sa s nájomníkom my a navrhneme mu protihodnotu."};
+document.getElementById("feat").innerHTML=feat.map(([i,t,k])=>`<div class="fc"><span class="fi">${ic[i]}</span><h3>${t}</h3><p>${featText[k]||all[k]}</p></div>`).join("");
+const skip=new Set(feat.map(f=>f[2]));
+document.getElementById("cols").innerHTML=svc.map(([h,items])=>`<div><h3>${h}</h3><ul>${items.filter(([b])=>!skip.has(b)).map(([b,s])=>`<li><b>${b}</b><button class="info" type="button" aria-label="Viac o: ${b}">i<span class="tip" role="tooltip">${s}</span></button></li>`).join("")}</ul></div>`).join("");
+document.querySelectorAll(".info").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();const o=b.classList.contains("open");document.querySelectorAll(".info.open").forEach(x=>x.classList.remove("open"));if(!o)b.classList.add("open")}));
+document.addEventListener("click",()=>document.querySelectorAll(".info.open").forEach(x=>x.classList.remove("open")));
 
 const tick=`<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#bcd8ec" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const checks=["<b>Všetkých 13 služieb</b> je v cene.","<b>Výmenu nájomníka platí nový nájomník</b>, nie vy.","<b>Bez viazanosti.</b> Zostávate, lebo ste spokojný.","<b>Faktúra na správu.</b> Náklad si môžete uplatniť v daňovom priznaní.","Bežne sa platí <b>8 až 15 % z nájmu</b>. U nás pevný poplatok."];
+const checks=["<b>Všetkých 14 služieb</b> je v cene.","<b>Výmenu nájomníka platí nový nájomník</b>, nie vy.","<b>Bez viazanosti.</b> Zostávate, lebo ste spokojný.","<b>Faktúra na správu.</b> Náklad si môžete uplatniť v daňovom priznaní.","Bežne sa platí <b>8 až 15 % z nájmu</b>. U nás pevný poplatok."];
 document.getElementById("checks").innerHTML=checks.map(c=>`<li>${tick}<span>${c}</span></li>`).join("");
 
-const sol=[["Re-Štart","Byt ako nový medzi nájomníkmi: hĺbkové čistenie parou, tepovanie sedačky, drobné opravy, kontrola a návrhy vylepšení.",1],["Ready-to-Rent","Nový byt od developera pripravíme na prenájom: vizualizácia, rozpočet, nákup, remeselníci, fotky a nájomník."],["Renew-to-Rent","Starší byt obnovíme tak, aby sa prenajal rýchlo a za vyšší nájom."],["Väčšie opravy a rekonštrukcie","Zabezpečíme remeselníkov a postrážime termíny aj rozpočet."]];
-document.getElementById("sol").innerHTML=sol.map(([h,p,k])=>`<div class="s${k?" key":""}"><h3>${h}</h3><p>${p}</p></div>`).join("");
+const sol=[["Re-Štart","Byt ako nový medzi nájomníkmi: hĺbkové čistenie parou, tepovanie sedačky, drobné opravy, kontrola a návrhy vylepšení.",1],["Ready-to-Rent","Nový byt od developera pripravíme na prenájom: vizualizácia, rozpočet, nákup, remeselníci, fotky a nájomník."],["Renew-to-Rent","Starší byt vyprázdnime, navrhneme, zrekonštruujeme, nastagujeme a prenajmeme. Vy len odsúhlasíte návrh."],["Dizajnový návrh","Interiérová dizajnérka pripraví 3D návrh, vyberie materiály aj nábytok. Ešte pred prerábkou viete, ako bude byt vyzerať."],["Krátkodobý prenájom","Byt pripravíme a spravujeme na Airbnb a Booking: fotky, ceny, komunikácia s hosťami, check-in aj upratovanie.",0,"Cena po dohode"],["Väčšie opravy a rekonštrukcie","Zabezpečíme remeselníkov a postrážime termíny aj rozpočet."]];
+document.getElementById("sol").innerHTML=sol.map(([h,p,k,t])=>`<div class="s${k?" key":""}"><h3>${h}</h3><p>${p}</p><span class="deal">Cena po dohode</span></div>`).join("");
 
-const ba=[["Kuchyňa","par-kpred","par-kpo","pôvodná hnedá linka a starý obklad","nová linka s bielymi a drevenými skrinkami"],["Kúpeľňa","par-bpred","par-bpo","stará vaňa a rozbitá podlaha","sprchový kút, nový obklad a podsvietené zrkadlo"],["Z komory tretia izba","par-ipred","par-ipo","stará tapeta a holá podlaha","úzka izba s posteľou a pracovným stolíkom pri okne"]];
-document.getElementById("ba").innerHTML=ba.map(([h,a,b,da,db])=>`<div><div class="duo"><figure><img src="img/${a}.jpg" alt="${h} pred: ${da}"><span class="tag">Pred</span></figure><figure><img src="img/${b}.jpg" alt="${h} po: ${db}"><span class="tag po">Po</span></figure></div><h3>${h}</h3></div>`).join("");
 
-const gal=[["mil-po2","Miletičova, Bratislava","Obývačka so sivou rohovou sedačkou a pruhovaným kobercom"],["mil-kuch","Miletičova, Bratislava","Kuchyňa s jedálenským stolom a policami"],["mil-spal","Miletičova, Bratislava","Spálňa s manželskou posteľou a obrazom"],["par-spal","Pártošovej, Žiar nad Hronom","Spálňa s čalúnenou posteľou"],["par-chod","Pártošovej, Žiar nad Hronom","Chodba s bielou vstavanou skriňou"],["han-po2","Hanulova, Dúbravka","Pracovný kút v spálni"]];
+const gal=[["g-hod-1", "Hodžova, Trenčín", "Obývačka s rámami, sochou a kvetmi vo váze"], ["g-hod-2", "Hodžova, Trenčín", "Obývačka s okrúhlym stolom, oranžovými stoličkami a kvetmi"], ["g-par-1", "Pártošovej, Žiar nad Hronom", "Jedálenský kút so svietidlom a knižnicou"], ["g-par-2", "Pártošovej, Žiar nad Hronom", "Spálňa s čalúnenou posteľou a svietidlom"], ["g-snp-1", "SNP, Žiar nad Hronom", "Jedálenský stolík s pampasovou trávou"], ["g-snp-2", "SNP, Žiar nad Hronom", "Umývadlo so zrkadlom a suchými kvetmi"], ["g-han-1", "Hanulova, Bratislava", "Svetlá izba s posteľou a pracovným stolom"], ["g-han-2", "Hanulova, Bratislava", "Polica s obrazom a dekoráciami nad posteľou"], ["g-mil-1", "Miletičova, Bratislava", "Obývačka so sivou sedačkou"]];
 const strip=document.getElementById("strip");
 strip.innerHTML=gal.map(([f,c,a])=>`<figure><img src="img/${f}.jpg" alt="${a}"><figcaption>${c}</figcaption></figure>`).join("");
 const step=d=>{const w=strip.querySelector("figure")?.getBoundingClientRect().width||400;strip.scrollBy({left:d*(w+16),behavior:"smooth"})};
@@ -419,6 +554,77 @@ document.getElementById("prev").addEventListener("click",()=>step(-1));
 document.getElementById("next").addEventListener("click",()=>step(1));
 strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
 }
+</script>
+
+<style>
+/* svetlý krémový návrh, tmavé len pásy */
+nav{background:rgba(28,19,17,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,164,92,.2)}
+.hero,.price-band,.contact{background:radial-gradient(900px 520px at 85% 10%,var(--glow),transparent 65%),#1c1311}
+.btn{color:var(--on-acc)}
+.btn.ghost{color:#f6efe8;border-color:rgba(255,255,255,.45)}
+.hero .lead{color:#e2c48a}
+:root[data-acc=b] .hero .lead{color:#efc3cd}
+.hero figcaption{background:rgba(28,19,17,.82)}
+.hero figcaption b,.price-band .amount{color:#e2c48a}
+:root[data-acc=b] .hero figcaption b,:root[data-acc=b] .price-band .amount{color:#f2c9d2}
+.logo span{color:#e2c48a}
+:root[data-acc=b] .logo span{color:#f2c9d2}
+.stats{background:var(--bg2)}
+.tag{background:var(--bur)}
+.tag.po{background:#c9a45c;color:#1c1311}
+.sol .s{background:var(--card)}
+.sol .s.key{background:#1c1311;color:#fff}
+.sol .s.key h3{color:#e2c48a}
+:root[data-acc=b] .sol .s.key{background:var(--bur)}
+:root[data-acc=b] .sol .s.key h3{color:#fff}
+.journey{background:var(--bg)}
+.j-big b,.j-eyebrow,.j-bar div.on{color:var(--gold-ink)}
+.j-bar div i u{background:var(--gold)}
+.svc h3{color:var(--gold-ink)}
+footer{background:#140d0c;color:#a8988e}
+.acc-sw{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9999;display:flex;gap:6px;background:#fff;border:2px solid #2a1d18;padding:6px;border-radius:999px;box-shadow:0 14px 40px -8px rgba(0,0,0,.45);font:700 16px Figtree,sans-serif}
+.acc-sw button{border:0;border-radius:999px;padding:12px 22px;cursor:pointer;background:transparent;color:#2a1d18;display:flex;align-items:center;gap:10px;font:inherit;white-space:nowrap}
+.acc-sw button i{width:18px;height:18px;border-radius:50%}
+.acc-sw button[aria-pressed=true]{background:#2a1d18;color:#fff}
+</style>
+
+
+<style>
+/* bordová akcenty v oboch variantoch */
+.logo span,.hero figcaption b,.price-band .amount{color:#f2c9d2}
+.hero .lead{color:#f4d3da}
+.sol .s.key{background:var(--bur)}.sol .s.key h3{color:#fff}
+/* 1: tmavá bordová */
+:root[data-band=bur] nav{background:rgba(92,10,31,.96);border-bottom:1px solid rgba(255,255,255,.12)}
+:root[data-band=bur] .hero,:root[data-band=bur] .price-band,:root[data-band=bur] .contact{background:radial-gradient(900px 520px at 85% 0%,rgba(255,255,255,.09),transparent 60%),linear-gradient(160deg,#7d1029,#480918)}
+:root[data-band=bur] .hero .btn:not(.ghost),:root[data-band=bur] .contact .btn,:root[data-band=bur] nav .btn{background:#faf6f0;color:#8c1430}
+:root[data-band=bur] footer{background:#2c0911;color:#d9b9c0}
+/* 2: celá svetlá */
+:root[data-band=light] nav{background:rgba(250,246,240,.94);color:#2a1d18;border-bottom:1px solid #e8ddd0}
+:root[data-band=light] nav .links a{color:#2a1d18}
+:root[data-band=light] .logo,:root[data-band=light] footer .logo{color:#2a1d18}
+:root[data-band=light] .logo span{color:#8c1430}
+:root[data-band=light] .hero,:root[data-band=light] .price-band,:root[data-band=light] .contact{background:#f2e7de;color:#2a1d18}
+:root[data-band=light] .hero h1,:root[data-band=light] .price-band h2,:root[data-band=light] .contact h2{color:#2a1d18}
+:root[data-band=light] .hero .lead{color:#8c1430}
+:root[data-band=light] .hero .sub,:root[data-band=light] .price-band .per,:root[data-band=light] .price-band .note,:root[data-band=light] .contact .lead,:root[data-band=light] .contact .mail{color:#6f5f56}
+:root[data-band=light] .price-band .amount{color:#8c1430}
+:root[data-band=light] .btn.ghost{color:#2a1d18;border-color:#2a1d18}
+:root[data-band=light] .checks li{border-color:#e2d4c6!important;color:#2a1d18}
+:root[data-band=light] footer{background:#2a1d18;color:#cdbdb3}
+:root[data-band=light] footer .logo{color:#fff}
+.acc-sw{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:9999;display:flex;gap:6px;background:#fff;border:2px solid #2a1d18;padding:6px;border-radius:999px;box-shadow:0 14px 40px -8px rgba(0,0,0,.45);font:700 16px Figtree,sans-serif}
+.acc-sw button{border:0;border-radius:999px;padding:12px 22px;cursor:pointer;background:transparent;color:#2a1d18;display:flex;align-items:center;gap:10px;font:inherit;white-space:nowrap}
+.acc-sw button i{width:18px;height:18px;border-radius:50%;border:1px solid #2a1d18}
+.acc-sw button[aria-pressed=true]{background:#2a1d18;color:#fff}
+</style>
+<div class="acc-sw" role="group" aria-label="Variant"><button data-v="bur" aria-pressed="true"><i style="background:#7d1029"></i>1 · Tmavá bordová</button><button data-v="light" aria-pressed="false"><i style="background:#f2e7de"></i>2 · Celá svetlá</button></div>
+<script>
+(function(){
+function set(v){document.documentElement.setAttribute("data-band",v);var bs=document.querySelectorAll(".acc-sw button");for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-pressed",bs[i].getAttribute("data-v")===v?"true":"false");}
+var bs=document.querySelectorAll(".acc-sw button");for(var i=0;i<bs.length;i++)(function(b){b.addEventListener("click",function(e){e.preventDefault();set(b.getAttribute("data-v"))});})(bs[i]);
+set(/light/.test(location.search+location.hash)?"light":"bur");
+})();
 </script>
 </body>
 </html>
